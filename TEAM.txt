@@ -1,0 +1,22 @@
+/ File with team details and who did which part of the code
+SECTION:       S1
+
+ZIP_FILE:      CS213_A3_PART1_S1_20240459_20250093_20250420_20250897.zip
+
+ID1:           20240459
+NAME1:         Mohamed Ibrahem
+FILES1:       Setting up the Private GitHub Repo, doing class MemoryConsoleUI , Building the unified main.cpp menu code comments/cleanup
+
+ID2:           20250897
+NAME2:         Eyad Ahmed
+FILES2:        Implementing and testing Game 2 classes, doing class MemoryBoard
+
+ID3:           20250093
+NAME3:         Anas Rafat
+FILES3:        Implementing and testing Game 1 classes, doing class NumericalBoard
+
+ID4:           20250420
+NAME4:         Omar Ahmed
+FILES4:        Creating the UML diagram, writing Task 1 documentation, and compiling the report, doing class NumericalConsoleUI, TEAM.txt
+
+GITHUB:  mohamedibrahem12/Assignment_3_OOP_XO      
